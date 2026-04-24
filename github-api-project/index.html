@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Profile Viewer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>GitHub Profile Viewer</h1>
+
+    <div class="search-box">
+      <input type="text" id="username" placeholder="Enter GitHub username">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="error" class="error"></div>
+    <div id="profile" class="profile-card"></div>
+  </div>
+
+  <!-- IMPORTANT: module -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
